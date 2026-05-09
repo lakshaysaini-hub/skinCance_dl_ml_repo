@@ -1,0 +1,13 @@
+dataset/
+datasets/
+HAM_BINARY/
+models/
+
+*.h5
+*.keras
+*.pt
+*.pth
+
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
